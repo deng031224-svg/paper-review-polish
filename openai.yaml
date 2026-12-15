@@ -1,0 +1,4 @@
+interface:
+  display_name: "论文综述润色"
+  short_description: "Polish review manuscripts without defensive writing"
+  default_prompt: "使用 $paper-review-polish 润色这一段，保持研究对象和证据强度，直接给可入稿版本。"
